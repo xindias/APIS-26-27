@@ -1,0 +1,52 @@
+{
+  "Id": "VM-001",
+  "Nombre": "Expendedora Planta 2",
+  "Ubicación": "Edificio A, Planta 2",
+  "Estado": "operativa",
+  "ultima_actualizacion": "2026-11-26T13:02:00Z",
+  "pagos": {
+    "efectivo": {
+      "habilitado": true,
+      "monedas_aceptadas": [0.05, 0.10, 0.20, 0.50, 1.00 ,2.00],
+      "billetes_aceptados": [5, 10, 20]
+    },
+    "tarjeta": {
+      "habilitado": true
+    },
+    "contactless": {
+      "habilitado": false
+    }
+  },
+  "inventario": [
+    {
+      "Prod1": {
+        "codigo": "P-101",
+        "nombre": "Agua mineral 500 ml",
+        "categoría": "bebidas",
+        "precio ": "1.20 EUR",
+        "stock_actual": 12,
+        "stock_maximo": 20
+      }
+    },
+    {
+      "Prod2": {
+        "codigo": "P-102",
+        "nombre": "Refresco de cola 330 ml",
+        "categoría": "bebidas",
+        "precio ": "1.80 EUR",
+        "stock_actual": 3,
+        "stock_maximo": 15
+      }
+    },
+    {
+      "Prod3": {
+        "codigo": "P-201",
+        "nombre": "Barrita de chocolate",
+        "categoría": "snacks",
+        "precio ": "1.50 EUR",
+        "stock_actual": 0,
+        "stock_maximo": 25
+      }
+    }
+  ]
+}
