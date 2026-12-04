@@ -1,16 +1,13 @@
 services:
   - type: web
-    name: task-tracker
+    name: Apis
     runtime: node # Cambia a python, docker, ruby, go, etc. según tu proyecto
     plan: free
+    repo: https://github.com/xindias/APIS-26-27
+    rootDir: Ejemplo1
     buildCommand: npm install # Comando para instalar dependencias
     startCommand: npm start   # Comando para arrancar tu servidor
     envVars:
-      - key: DATABASE_URL
+      - key: NODE_ENV
         fromDatabase:
-          name: task-tracker-db
-          property: connectionString
-
-databases:
-  - name: task-tracker-db
-    plan: free
+          value: production
